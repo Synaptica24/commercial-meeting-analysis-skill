@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analise Comercial"
+  short_description: "Analise reunioes e gere insights comerciais."
+  default_prompt: "Analise esta reuniao comercial e entregue os pontos importantes."
